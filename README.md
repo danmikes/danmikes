@@ -23,6 +23,7 @@
 | Site | Concept | Stack | Code | Platform |
 |:----:|:-------:|:-----:|:----:| :------: |
 | **Offer** | Flow | Python | [offer](https://github.com/ta-survey/offer) | Win |
+| **DocGen** | Doc | Python | [docgen](https://github.com/ta-survey/docgen) | Win |
 | **TAsurvey** | Script | Shell | [tasurvey](https://github.com/dan-mikes/tasurvey) | Win |
 | **Transavia** | Process | Python | [py](https://github.com/danmikes/py) | Win |
 
