@@ -22,8 +22,8 @@
 ## **Corporate**
 | Site | Concept | Stack | Code | Platform |
 |:----:|:-------:|:-----:|:----:| :------: |
+| **Docket** | Doc | Python | [docket](https://github.com/ta-survey/docket) | Win |
 | **Offer** | Flow | Python | [offer](https://github.com/ta-survey/offer) | Win |
-| **DocGen** | Doc | Python | [docgen](https://github.com/ta-survey/docgen) | Win |
 | **TAsurvey** | Script | Shell | [tasurvey](https://github.com/dan-mikes/tasurvey) | Win |
 | **Transavia** | Process | Python | [py](https://github.com/danmikes/py) | Win |
 
