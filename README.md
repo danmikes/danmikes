@@ -25,6 +25,6 @@
 | **Docket** | Doc | Python | [docket](https://github.com/ta-survey/docket) | Win |
 | **Offer** | Flow | Python | [offer](https://github.com/ta-survey/offer) | Win |
 | **TAsurvey** | Script | Shell | [tasurvey](https://github.com/dan-mikes/tasurvey) | Win |
-| **Transavia** | Process | Python | [py](https://github.com/danmikes/py) | Win |
+| **Transavia** | Process | Python | [transavia](https://github.com/danmikes/transavia) | Win |
 
 </div>
